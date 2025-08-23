@@ -1,1 +1,25 @@
 @import "tailwindcss";
+
+.product-image-container {
+  position: relative;
+}
+
+.product-default-image,
+.product-hover-image {
+  transition: opacity 0.3s ease;
+}
+
+.product-hover-image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  opacity: 0;
+}
+
+.product-image-container:hover .product-default-image {
+  opacity: 0;
+}
+
+.product-image-container:hover .product-hover-image {
+  opacity: 1;
+}

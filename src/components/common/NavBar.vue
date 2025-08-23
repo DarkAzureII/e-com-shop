@@ -5,7 +5,7 @@
         <!-- Logo -->
         <div class="flex-shrink-0">
           <router-link to="/" class="text-2xl font-black text-black">
-            UrbanFit
+            Fresh Steps
           </router-link>
         </div>
 

@@ -4,7 +4,7 @@
 
       <!-- BRAND -->
       <div>
-        <h2 class="text-2xl font-black mb-2">UrbanFit</h2>
+        <h2 class="text-2xl font-black mb-2">Fresh Steps</h2>
         <p class="text-gray-400 text-sm">
           Streetwear for the bold. Designed for expression and comfort.
         </p>
