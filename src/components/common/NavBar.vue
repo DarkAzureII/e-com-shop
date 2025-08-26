@@ -1,13 +1,18 @@
 <template>
-  <nav class="bg-white shadow-sm sticky top-0 z-50">
+  <nav class="bg-white sticky top-0 z-50">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex justify-between items-center h-16">
         <!-- Logo -->
         <div class="flex-shrink-0">
-          <router-link to="/" class="text-2xl font-black text-black">
-            Fresh Steps
+          <router-link to="/" class="flex items-center">
+            <img
+              src="/logo.svg"
+              alt="Fresh Steps Logo"
+              class="h-24 sm:h-36 md:h-48 lg:h-60 xl:h-96 w-auto mt-4 sm:mt-6 md:mt-8 lg:mt-10"
+            />
           </router-link>
         </div>
+
 
         <!-- Desktop Menu -->
         <div class="hidden md:block">

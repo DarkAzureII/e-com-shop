@@ -10,12 +10,19 @@
 </template>
 
 <script setup>
-import { computed } from 'vue'
+import { computed, onMounted } from 'vue'
 import { useRoute } from 'vue-router'
+import { useCartStore } from '@/stores/cart'
 import NavBar from './components/common/NavBar.vue'
 import Footer from './components/common/FooterView.vue'
 import Cart from './components/common/CartView.vue'
 
 const route = useRoute()
 const isAdminRoute = computed(() => route.path.startsWith('/admin'))
+
+const cartStore = useCartStore()
+
+onMounted(() => {
+  cartStore.initializeCart()
+})
 </script>
